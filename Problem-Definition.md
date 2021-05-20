@@ -5,7 +5,7 @@
 |1.|Should you machine be mobile or fixed?|It should be portable|✔|||
 |2.|What should be the maximum weight of Machine?|It should be less than 4 kgs|||✔|
 |3.|what should be the dimensions of your machine?|2ft x 2ft x 2ft|||✔|
-|4.|what is your budget for this design?|Rs 2500|||✔|
+|4.|what is your budget for this design?|Rs 3000|||✔|
 |5.|Do you want the machine to be flexible to adjust to different sizes of the cups?|Yes|✔|||
 |6.|How many cups at once should the machine be able to crush?|3 Cups|||✔|
 |7.|What more do u expect in from this machine?|A sensor which detects the persence of person to avoid wastage of energy||✔||

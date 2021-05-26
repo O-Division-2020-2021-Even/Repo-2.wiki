@@ -1,5 +1,7 @@
 # Gathering Pertinent Information
 ## NEED STATEMENT
+### Automatic Cup Crusher
+In 
 |Sl.no| Project Name | Electrical Components| Mechanical Components | Mechanism/Working Principle Identified | Links |
 |-----|--------------|----------------------|-----------------------|----------------------------------------|-------|
 |1.|Crush Cans Effortlessly with an Arduino-Powered Arm | Arduino, linear actuator,12V DC power supply, L298 H-Bridge Module | 2×4 wood, Plywood scraps, Wood screws | Linear actuators convert the fast rotation of a DC motor into slow linear movement, and they can provide quite a strong pushing or pulling force. You can easily control these actuators using a simple H-bridge circuit — put it together with an Arduino and a bit of woodwork, and you can make yourself an automatic crusher for beverage cans | https://makezine.com/projects/arduino-can-crusher/|

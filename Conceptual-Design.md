@@ -1,6 +1,6 @@
 # Conceptual Design
 
-## Funtion Tree
+## Function Tree
 ![Function Tree](https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/Function%20Tree.jpeg) 
  
 ## Morphological chart

@@ -26,3 +26,16 @@
 |7|Sensing the presence of cup|
 |8|Process completion indicator|
 
+|SI no.|Constraints|
+|------|-----------|
+|1|Machine should be less than 4 kg|
+|2|The dimensions of machine should be 2ft×2ft×2ft|
+|3|Budget of the design should not exceed more than Rs.3000|
+|4|Machine should crush atleast 3 cups per minute|
+
+
+|SI no.|Objectives|
+|------|----------|
+|1|Machine should be portable|
+|2|Machine should flexible to adjust to different sizes of the cups|
+|3|Machine should be user friendly|

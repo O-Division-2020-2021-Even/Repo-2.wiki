@@ -1,6 +1,6 @@
 ### 1.2 Questions and Answers
                                                      
-|S.No|Questions|answers|Objective|Function|Constraint|
+|S.No|Questions|Answers|Objective|Function|Constraint|
 |----|---------|-------|---------|--------|----------|
 |1.|Should you machine be mobile or fixed?|It should be portable|✔|||
 |2.|What should be the maximum weight of Machine?|It should be less than 4 kgs|||✔|

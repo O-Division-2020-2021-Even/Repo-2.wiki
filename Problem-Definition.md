@@ -30,15 +30,34 @@ A Eatery is planning to dispose its used cups by crushing the cups to minimize t
 |4|Weight of the machine| It should at most 4 kgs|
 |5|Materials to be used| Materials used to build, must be non toxic and light weight|
 |6|Budget|Rs.3000|
-||||
 
-
-|SI no.|Objectives|
+### 1.3 Identifying Client's Objectives
+***
+Step 1: Prepare a list of design objectives
+|SI no.| Objectives|
 |------|----------|
 |1|Machine should be portable|
 |2|Machine should flexible to adjust to different sizes of the cups|
 |3|Machine should be user friendly|
 
+Problem definition version 1.1 
+Design a fully automated cup crushing machine which is portable and user friendly.
+
+### 1.4 Identify constraints
+***
+Step 1: Prepare a list of design constraints
+|SI no.| Constraints|
+|------|-----------|
+|1|Machine should be less than 4 kg|
+|2|The dimensions of machine should be 2ft×2ft×2ft|
+|3|Budget of the design should not exceed more than Rs.3000|
+|4|Machine should crush at least 3-6 cups per minute|
+
+### Problem definition version 1.2 
+Design a fully automated cup crushing machine which is portable and user friendly. The machine should be less than 4kgs in weight, with dimensions 2ft×2ft×2ft. The budget of the design should not exceed more than Rs.3000 and the machine should crush at least 3-6 cups per minute with appreciable efficiency. 
+
+### 1.5 Establish Functions
+***
 | SI No.| FUNCTIONS|
 |-------|----------|
 |1| Take the cup|
@@ -50,11 +69,6 @@ A Eatery is planning to dispose its used cups by crushing the cups to minimize t
 |7|Sensing the presence of cup|
 |8|Process completion indicator|
 
-|SI no.|Constraints|
-|------|-----------|
-|1|Machine should be less than 4 kg|
-|2|The dimensions of machine should be 2ft×2ft×2ft|
-|3|Budget of the design should not exceed more than Rs.3000|
-|4|Machine should crush atleast 3-6 cups per minute|
-
-
+### Problem definition version 1.3
+***
+Design a Automatic Cup Crushing Machine, which is of dimensions 2ft*2ft*2ft and of weight less than 4Kg.Capable of crushing the cups and dispensing them into a dustbin, this machine should take in only 3cups at a time to crush and its efficiency should be able to crush at least 3 to 6 cups per min. Budget being Rs3000 the machine should be flexible to adjust to different sizes of the cups and must also be user friendly.

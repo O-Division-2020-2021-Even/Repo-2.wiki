@@ -1,3 +1,9 @@
+# Need Statement:
+
+***
+A Eatery is planning to dispose its used cups by crushing the cups to minimize the size of each cup   
+
+
 ### 1.2 Questions and Answers
                                                      
 |S.No|Questions|Answers|Objective|Function|Constraint|

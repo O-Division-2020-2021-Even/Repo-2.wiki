@@ -19,7 +19,7 @@
 ![Function Tree](https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/function%20tree%202.jpg) 
 ## Sub Systems Identified
 ***
-1.Cup Handling
+1.Cup Handling 
 2.Disposal
 3.Indication
 

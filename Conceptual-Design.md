@@ -25,4 +25,13 @@
 
 ## Morphological chart
 ***
-![Morphological chart](https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/Morphological%20Chart.jpeg)
+|Sl.No| Sub function|Means 1|Means 2|Means 3|Means 4|
+|-----|-------------|-------|-------|-------|-------|
+|1.|![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fimage.shutterstock.com%2Fimage-photo%2Fmountains-under-mist-morning-amazing-260nw-1725825019.jpg&imgrefurl=https%3A%2F%2Fwww.shutterstock.com%2Fcategory%2Fnature&tbnid=ez-ubljHwN9MSM&vet=12ahUKEwjozsquvZfxAhVj0XMBHU--CxMQMygAegUIARDSAQ..i&docid=LlgDpz1LoiuznM&w=390&h=280&q=images&safe=active&ved=2ahUKEwjozsquvZfxAhVj0XMBHU--CxMQMygAegUIARDSAQ)|||||
+|2.||||||
+|3.||||||
+|4.||||||
+|5.||||||
+|6.||||||
+|7.||||||
+

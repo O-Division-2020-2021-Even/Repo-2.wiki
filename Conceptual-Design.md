@@ -1,7 +1,28 @@
 # Conceptual Design
 
+## Establishing Functions
+***
+| SI No.| FUNCTIONS|
+|-------|----------|
+|1| Take the cup|
+|2| Hold the cup|
+|3|Sense the cup|
+|4|Crush the cup|
+|5|Dispose pieces|
+|6|Dropping the cup|
+|7|Sensing the presence of cup|
+|8|Process completion indicator|
+
+
 ## Function Tree
+***
 ![Function Tree](https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/function%20tree%202.jpg) 
- 
+## Sub Systems Identified
+***
+1.Cup Handling
+2.Disposal
+3.Indication
+
 ## Morphological chart
+***
 ![Morphological chart](https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/Morphological%20Chart.jpeg)

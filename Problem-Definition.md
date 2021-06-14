@@ -1,10 +1,10 @@
 # Need Statement:
 
 ***
-A Eatery is planning to dispose its used cups by crushing the cups to minimize the size of each cup   
+A Eatery is planning to dispose its used cups by crushing the cups to minimize the size of each cup to ease the transportation of these crushed cups to the disposal unit. Hence the need is to design a fully automatic machine for the same.
 
-
-### 1.2 Questions and Answers
+### 1.1 Questions and Answers
+***
                                                      
 |S.No|Questions|Answers|Objective|Function|Constraint|
 |----|---------|-------|---------|--------|----------|
@@ -20,6 +20,24 @@ A Eatery is planning to dispose its used cups by crushing the cups to minimize t
 |10.|Do you want the machine to be designed for disposal of a specific kind of cups or any kind of cups(Garage segregation)?|No||✔||
 
 
+### 1.2 Basic Survey and requirements
+***
+|SI no.| Observation | Requirements|
+|------|-------------|-------------|
+|1|Number of cups to be crushed| The machine should crush atleast 3-6 per minute|
+|2|Number of hours the machine should work per day|It should work for more than 4 hours|
+|3|Size of the machine| The machine should be 2ft×2ft×2ft|
+|4|Weight of the machine| It should at most 4 kgs|
+|5|Materials to be used| Materials used to build, must be non toxic and light weight|
+|6|Budget|Rs.3000|
+||||
+
+
+|SI no.|Objectives|
+|------|----------|
+|1|Machine should be portable|
+|2|Machine should flexible to adjust to different sizes of the cups|
+|3|Machine should be user friendly|
 
 | SI No.| FUNCTIONS|
 |-------|----------|
@@ -37,11 +55,6 @@ A Eatery is planning to dispose its used cups by crushing the cups to minimize t
 |1|Machine should be less than 4 kg|
 |2|The dimensions of machine should be 2ft×2ft×2ft|
 |3|Budget of the design should not exceed more than Rs.3000|
-|4|Machine should crush atleast 3 cups per minute|
+|4|Machine should crush atleast 3-6 cups per minute|
 
 
-|SI no.|Objectives|
-|------|----------|
-|1|Machine should be portable|
-|2|Machine should flexible to adjust to different sizes of the cups|
-|3|Machine should be user friendly|

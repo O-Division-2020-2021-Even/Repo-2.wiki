@@ -27,11 +27,11 @@
 ***
 |Sl.No| Sub function|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
-|1.||||||
-|2.||||||
-|3.||||||
-|4.||||||
-|5.||||||
-|6.||||||
-|7.||||||
+|1.|Sensing the cup|||||
+|2.|Holding the cup|||||
+|3.|Crushing the cup|||||
+|4.|Dropping the cup|||||
+|5.|Sensing the presence of people|||||
+|6.|Process completion indicator|||||
+|7.|Machine ON/OFF|||||
 

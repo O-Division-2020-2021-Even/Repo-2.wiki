@@ -27,7 +27,7 @@
 ***
 |Sl.No| Sub function|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
-|1.|![1](https://user-images.githubusercontent.com/83649528/121995502-a32f4400-cdc4-11eb-8a88-5452d74ffed8.png)|||||
+|1.||||||
 |2.||||||
 |3.||||||
 |4.||||||

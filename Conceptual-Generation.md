@@ -27,11 +27,11 @@
 ***
 |Sl.No| Sub function|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
-|1.|Sensing the cup|![Buzzer](![buzzer](https://user-images.githubusercontent.com/83649528/122179922-959dbb00-cea5-11eb-9b99-27b84890ee7d.jpg))Buzzer|Infrared sensor |||
+|1.|Sensing the cup|![proximity sensor](https://user-images.githubusercontent.com/83649528/122181221-cb8f6f00-cea6-11eb-9e59-666e22e88e5c.jpg)Proximity Sensor| Infrared sensor |||
 |2.|Holding the cup|![robot-arm-500x500](https://user-images.githubusercontent.com/83649528/122176217-fe833400-cea1-11eb-9c71-e67c954fa1f6.jpg)Robotic Arm|Small Compartment |||
-|3.|Crushing the cup|![Reciprocating machine](![reciprocating machine](https://user-images.githubusercontent.com/83649528/122179598-4d7e9880-cea5-11eb-98bc-9d7164f7e2d1.jpg))Reciprocating machine|Impact Crusher ![Impact Crusher jpg1](https://user-images.githubusercontent.com/83648153/122174789-a435a380-cea0-11eb-990a-86ad91ad9c30.jpg)|||
-|4.|Dropping the cup|![Conveyor Belt](![conveyer belt1](https://user-images.githubusercontent.com/83649528/122179733-6ab36700-cea5-11eb-97ec-0a0b494329cc.jpg))Conveyor Belt|Manually|||
-|5.|Sensing the presence of people|![Buzzer](![buzzer](https://user-images.githubusercontent.com/83649528/122179922-959dbb00-cea5-11eb-9b99-27b84890ee7d.jpg))Buzzer|Infrared Sensor |||
-|6.|Process completion indicator|![Buzzer](![buzzer](https://user-images.githubusercontent.com/83649528/122179922-959dbb00-cea5-11eb-9b99-27b84890ee7d.jpg))Buzzer|LCD Screen Display |||
-|7.|Machine ON/OFF|![SPST switch](![switch spst1](https://user-images.githubusercontent.com/83649528/122180157-cc73d100-cea5-11eb-9c8f-8f82d1cf6a4e.jpg))SPST switch||||
+|3.|Crushing the cup|![reciprocating machine](https://user-images.githubusercontent.com/83649528/122181328-e5c94d00-cea6-11eb-983e-4c738a0156ce.jpg)Reciprocating Machine|Impact Crusher ![Impact Crusher jpg1](https://user-images.githubusercontent.com/83648153/122174789-a435a380-cea0-11eb-990a-86ad91ad9c30.jpg)|||
+|4.|Dropping the cup|![conveyer belt1](https://user-images.githubusercontent.com/83649528/122181496-085b6600-cea7-11eb-9111-ee8d5f85ef8e.jpg)Conveyor Belt|Manually|||
+|5.|Sensing the presence of people|![proximity sensor](https://user-images.githubusercontent.com/83649528/122181221-cb8f6f00-cea6-11eb-9e59-666e22e88e5c.jpg)Proximity Sensor|Infrared Sensor |||
+|6.|Process completion indicator|![buzzer](https://user-images.githubusercontent.com/83649528/122181740-42c50300-cea7-11eb-9afa-36a20db225ad.jpg)Buzzer|LCD Screen Display |||
+|7.|Machine ON/OFF|![switch spst1](https://user-images.githubusercontent.com/83649528/122181840-58d2c380-cea7-11eb-9b45-ab7ca2f06f08.jpg)SPST Switch||||
 

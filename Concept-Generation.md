@@ -37,4 +37,17 @@
 
 ## Designs
 Concept 1:
+***
 ![WhatsApp Image 2021-06-16 at 9 25 11 PM](https://user-images.githubusercontent.com/83649528/122265525-7a0ed080-cef6-11eb-8ec9-48c9c62f3c5d.jpeg)
+
+Concept 2:
+***
+![WhatsApp Image 2021-06-16 at 9 34 43 PM](https://user-images.githubusercontent.com/83649528/122267148-2ef5bd00-cef8-11eb-8349-f279f723b398.jpeg)
+
+Concept 3:
+***
+![4](https://user-images.githubusercontent.com/83649528/122267188-3b7a1580-cef8-11eb-9e0e-7a9b7b79baab.jpg)
+
+Concept 4:
+***
+![6](https://user-images.githubusercontent.com/83649528/122267480-8eec6380-cef8-11eb-8477-00431a02555c.jpeg)

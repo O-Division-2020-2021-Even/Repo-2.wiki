@@ -35,3 +35,5 @@
 |6.|Process completion indicator|![buzzer](https://user-images.githubusercontent.com/83649528/122181740-42c50300-cea7-11eb-9afa-36a20db225ad.jpg)Buzzer|LCD Screen Display ![LCD Screen Display](https://user-images.githubusercontent.com/83648153/122181662-317bf680-cea7-11eb-816a-c06b9f4111a9.jpg)||Speaker![speaker](https://user-images.githubusercontent.com/83646235/122235422-4ecab800-cedb-11eb-89d0-34e0e3db10bc.jpg)|
 |7.|Machine ON/OFF|![switch spst1](https://user-images.githubusercontent.com/83649528/122181840-58d2c380-cea7-11eb-9b45-ab7ca2f06f08.jpg)SPST Switch|Mini Push Button![Mini Push Button Switch](https://user-images.githubusercontent.com/83648153/122181673-3476e700-cea7-11eb-9ad9-e30d9747946e.jpg)|||
 
+## Designs
+Concept 1:

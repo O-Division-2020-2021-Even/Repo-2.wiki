@@ -29,7 +29,7 @@
 |-----|-------------|-------|-------|-------|-------|
 |1.|Sensing the cup||Infrared sensor |||
 |2.|Holding the cup||Small Compartment |||
-|3.|Crushing the cup||Impact Crusher |||
+|3.|Crushing the cup||Impact Crusher ![Impact Crusher jpg1](https://user-images.githubusercontent.com/83648153/122174789-a435a380-cea0-11eb-990a-86ad91ad9c30.jpg)|||
 |4.|Dropping the cup||Manually|||
 |5.|Sensing the presence of people||Infrared Sensor |||
 |6.|Process completion indicator||LCD Screen Display |||

@@ -21,3 +21,5 @@ image here
 |6|Score(+)||0|21|39|5|
 |7|Score(-)||0|-|7|-38|
 |8|Total||0|21|32|-33|
+
+According to Pugh Chart, The Concept 3 is Selected.

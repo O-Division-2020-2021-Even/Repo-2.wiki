@@ -1,4 +1,4 @@
-# Weightage of Each Objective
+# 6.1 Weightage of Each Objective
 
 |Sl.no|Objectives|Weightage|
 |-----|----------|---------|
@@ -8,7 +8,7 @@
 |4.|Use of standard parts|7|
 |5.|Cost|7|
 
-# PUGH CHART
+# 6.2 PUGH CHART
 
 |Sl.no|Objectives|Weightage|Concept.1|Concept.2|Concept.3|Concept.4|
 |-----|----------|---------|---------|---------|---------|---------|
@@ -23,7 +23,7 @@
 
 According to Pugh Chart, The Concept 3 is Selected.
 
-# Justification for the Scores Given
+# 6.3 Justification for the Scores Given
 
 |S.No|Concept Number|Objective|Score allocated|Justification for the score|
 |----|--------------|---------|---------------|---------------------------|
@@ -48,6 +48,6 @@ According to Pugh Chart, The Concept 3 is Selected.
 |||Use of standard parts|0|Gears are used|
 |||Cost|--7|Standard parts are comparatively expensive|
 
-# Selected Design
+# 6.4 Selected Design
 Concept 3
 ![concept selected](https://user-images.githubusercontent.com/83649528/122892042-b0b77180-d362-11eb-915b-a439948f1588.jpg)

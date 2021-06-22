@@ -49,5 +49,6 @@ Justification for the scores Given
 |||Use of standard parts|0|Gears are used|
 |||Cost|--7|Standard parts are comparatively expensive|
 
-
-
+# Selected Design
+Concept 3
+![concept selected](https://user-images.githubusercontent.com/83649528/122892042-b0b77180-d362-11eb-915b-a439948f1588.jpg)

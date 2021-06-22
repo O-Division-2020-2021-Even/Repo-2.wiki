@@ -9,7 +9,6 @@
 |5.|Cost|7|
 
 # PUGH CHART
-image here
 
 |Sl.no|Objectives|Weightage|Concept.1|Concept.2|Concept.3|Concept.4|
 |-----|----------|---------|---------|---------|---------|---------|
@@ -24,7 +23,7 @@ image here
 
 According to Pugh Chart, The Concept 3 is Selected.
 
-Justification for the scores Given
+#Justification for the scores Given
 
 |S.No|Concept Number|Objective|Score allocated|Justification for the score|
 |----|--------------|---------|---------------|---------------------------|

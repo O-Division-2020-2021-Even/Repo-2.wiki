@@ -53,10 +53,9 @@ Concept 3
 ![concept selected](https://user-images.githubusercontent.com/83649528/122892042-b0b77180-d362-11eb-915b-a439948f1588.jpg)
 
 # 6.5 Functional Clustering
+![function tree cluster 169](https://user-images.githubusercontent.com/83649528/122914060-e024a900-d377-11eb-8255-e7d94e95aca1.jpg)
 
-
-# 6.6 Sub-System List
-
+# 6.6 Sub-system List
 |S.No|Sub-system|
 |----|----------|
 |1|Cup Handling Unit|

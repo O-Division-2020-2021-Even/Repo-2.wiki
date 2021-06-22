@@ -33,5 +33,21 @@ Justification for the scores Given
 |||Portability|Datum|-|
 |||Use of standard parts|Datum|-|
 |||Cost|Datum|-|
-|2|Concept 2|
+|2|Concept 2|Safety|+9|It has cup slider and a small compartment to crush the cup|
+|||Ease of use|+5|Less human effort is required|
+|||Portability|0|It is portable|
+|||Use of standard parts|0|Impact crusher and a small compartment are used |
+|||Cost|+7|It is cheaper|
+|3|Concept 3|Safety|++9|Minimum manual work |
+|||Ease of use|+5|Proximity sensor is used to automatically switch ON/OFF|
+|||Portability|0|It is portable|
+|||Use of standard parts|++8|Reciprocating machine and a compartment to crush the cup|
+|||Cost|-7|Standard parts are comparatively expensive|
+|4|Concept 4|Safety|--9|It is not safe|
+|||Ease of use|+5|Just one step manual process(Dropping of the cup)|
+|||Portability|-6|Comparatively heavy |
+|||Use of standard parts|0|Gears are used|
+|||Cost|--7|Standard parts are comparatively expensive|
+
+
 

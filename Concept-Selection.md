@@ -23,3 +23,15 @@ image here
 |8|Total||0|21|32|-33|
 
 According to Pugh Chart, The Concept 3 is Selected.
+
+Justification for the scores Given
+
+|S.No|Concept Number|Objective|Score allocated|Justification for the score|
+|----|--------------|---------|---------------|---------------------------|
+|1|concept 1|Safety|Datum|-|
+|||Ease of use|Datum|-|
+|||Portability|Datum|-|
+|||Use of standard parts|Datum|-|
+|||Cost|Datum|-|
+|2|Concept 2|
+

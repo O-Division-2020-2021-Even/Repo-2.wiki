@@ -23,7 +23,7 @@
 
 According to Pugh Chart, The Concept 3 is Selected.
 
-#Justification for the scores Given
+# Justification for the Scores Given
 
 |S.No|Concept Number|Objective|Score allocated|Justification for the score|
 |----|--------------|---------|---------------|---------------------------|

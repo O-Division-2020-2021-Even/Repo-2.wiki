@@ -54,3 +54,12 @@ Concept 3
 
 # 6.5 Functional Clustering
 
+
+# 6.6 Sub-System List
+
+|S.No|Sub-system|
+|----|----------|
+|1|Cup Handling Unit|
+|2|Cup Disposal Unit|
+|3|Interface Unit|
+

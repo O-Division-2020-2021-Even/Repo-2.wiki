@@ -51,3 +51,6 @@ According to Pugh Chart, The Concept 3 is Selected.
 # 6.4 Selected Design
 Concept 3
 ![concept selected](https://user-images.githubusercontent.com/83649528/122892042-b0b77180-d362-11eb-915b-a439948f1588.jpg)
+
+# 6.5 Functional Clustering
+

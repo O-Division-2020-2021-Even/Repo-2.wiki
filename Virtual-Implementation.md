@@ -1,6 +1,14 @@
 # 3D Model
 
 ***
+### Working Assembly:
+![Working Assembly](https://user-images.githubusercontent.com/83648153/124563766-f6456580-de5d-11eb-9307-2548a96e65be.png)
+
+### Cup Handling Assembly:
+![Cup Handling](https://user-images.githubusercontent.com/83648153/124563785-fc3b4680-de5d-11eb-8eaf-5a495c4eb5fa.png)
+
+### Disposal Unit:
+![Disposal Unit](https://user-images.githubusercontent.com/83648153/124563805-02312780-de5e-11eb-89c2-81312b2d092c.png)
 
 ## Flowchart
 

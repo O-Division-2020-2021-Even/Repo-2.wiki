@@ -24,3 +24,12 @@
 
 ### System
 ![System Flowchart](https://user-images.githubusercontent.com/83648153/124561573-ae254380-de5b-11eb-8e8d-36237706d0de.jpeg)
+
+## Circuit
+
+***
+![Circuit](https://user-images.githubusercontent.com/83648153/124564329-94393000-de5e-11eb-82bc-c09e7164f9dc.jpeg)
+
+### Bill Of Materials
+
+***

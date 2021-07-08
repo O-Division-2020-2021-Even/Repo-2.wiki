@@ -35,6 +35,9 @@
 # Bill of Materials
 
 ***
+## Sub-System 1: Cup Handling Unit
+![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/124875821-f4f37480-dfe6-11eb-83dc-ef804c4eee0c.jpeg)
+
 ## Sub-System 2:Cup disposal unit
 ![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868208-118aaf00-dfdd-11eb-8204-1a9a4b7fba58.jpeg)
 

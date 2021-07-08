@@ -1,7 +1,7 @@
 # 3D Model
 
 ***
-## Sub-System 1
+## Sub-System 1:Cup handling unit
                                                             Crushing Pad
 ![Crushing Pad](https://user-images.githubusercontent.com/83648153/124829074-bda8a780-df95-11eb-964c-d4d1e926b977.png)
                                                               
@@ -12,33 +12,33 @@
                                                               Gear
 ![Gear](https://user-images.githubusercontent.com/83648153/124829144-d87b1c00-df95-11eb-9d3b-e8cd9e07036a.png)
 
-## Sub-System 2
+## Sub-System 2:Cup disposal unit
                                                              Bin
 ![Bin](https://user-images.githubusercontent.com/83648153/124829276-0d876e80-df96-11eb-8434-9f9bf84badbb.png)
 
-## Sub-System 3
+## Sub-System 3:Interface unit
                                                         IR Sensor and Switch
 ![Proximity Sensor and Switch](https://user-images.githubusercontent.com/83648153/124829339-2132d500-df96-11eb-8144-1ce953853085.png)
 
 # Flowchart
 
 ***
-## Sub-System 1
+## Sub-System 1:Cup handling unit
 ![Flowchart Sub system 1](https://user-images.githubusercontent.com/83648153/124561539-a2398180-de5b-11eb-8e66-00d35be44adf.jpeg)
 
-## Sub-System 2
+## Sub-System 2:Cup disposal unit
 ![Flowchart sub system 2](https://user-images.githubusercontent.com/83648153/124561550-a796cc00-de5b-11eb-8f7d-0b0dea4cc1e0.jpeg)
 
-## Sub-System 3
+## Sub-System 3:Interface unit
 ![Flowchart sub system 3](https://user-images.githubusercontent.com/83648153/124561560-aa91bc80-de5b-11eb-9cff-2fdd5fcb3714.jpeg)
 
 # Bill of Materials
 
 ***
-## Sub-System 2
+## Sub-System 2:Cup disposal unit
 ![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868208-118aaf00-dfdd-11eb-8204-1a9a4b7fba58.jpeg)
 
-## Sub-System 3
+## Sub-System 3:Interface unit
 ![SubSystem 3 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868804-f2d8e800-dfdd-11eb-8af7-6809197684be.jpeg)
 
 

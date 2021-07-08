@@ -12,3 +12,5 @@
 
 # Bill of Materials
 ***
+![System Bill of Materials](https://user-images.githubusercontent.com/83648153/124875838-f886fb80-dfe6-11eb-90c4-50fb216e64fb.jpeg)
+

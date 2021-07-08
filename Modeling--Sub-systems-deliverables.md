@@ -35,4 +35,6 @@
 # Bill of Materials
 
 ***
+## Sub-System 2
+![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868208-118aaf00-dfdd-11eb-8204-1a9a4b7fba58.jpeg)
 

@@ -38,3 +38,7 @@
 ## Sub-System 2
 ![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868208-118aaf00-dfdd-11eb-8204-1a9a4b7fba58.jpeg)
 
+## Sub-System 3
+![SubSystem 3 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868804-f2d8e800-dfdd-11eb-8af7-6809197684be.jpeg)
+
+

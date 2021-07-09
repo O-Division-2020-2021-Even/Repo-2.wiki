@@ -35,11 +35,14 @@
 # Sub system wise circuit diagram:
 
 ***
-## Interface unit
+## Interface Unit
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
 
+## Crushing Unit
 
 # Bill of Materials
+![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
+
 
 ***
 ## Sub-System 1: Cup Handling Unit

@@ -32,6 +32,13 @@
 ## Sub-System 3:Interface unit
 ![Flowchart sub system 3](https://user-images.githubusercontent.com/83648153/124561560-aa91bc80-de5b-11eb-9cff-2fdd5fcb3714.jpeg)
 
+# Sub system wise circuit diagram:
+
+***
+## Interface unit
+![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
+
+
 # Bill of Materials
 
 ***

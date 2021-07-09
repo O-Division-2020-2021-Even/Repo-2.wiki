@@ -39,9 +39,10 @@
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
 
 ## Crushing Unit
-
-
 ![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
+
+## Cup Sensing Unit
+![Screenshot (453)](https://user-images.githubusercontent.com/83649528/125107048-f82d5400-e0fd-11eb-8907-f7fca2e0ae3a.png)
 
 # Bill of Materials
 ***

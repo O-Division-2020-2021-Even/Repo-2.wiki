@@ -17,8 +17,11 @@
 ![Bin](https://user-images.githubusercontent.com/83648153/124829276-0d876e80-df96-11eb-8434-9f9bf84badbb.png)
 
 ## Sub-System 3:Interface unit
-                                                        IR Sensor and Switch
-![Proximity Sensor and Switch](https://user-images.githubusercontent.com/83648153/124829339-2132d500-df96-11eb-8144-1ce953853085.png)
+                                                        IR Sensor, Switch and Buzzer
+![Proximity Sensor Switch and Buzzer](https://user-images.githubusercontent.com/83648153/125118790-d0de8300-e10d-11eb-83f7-a33f7d86f076.png)
+
+                                                               Buzzer
+![Buzzer](https://user-images.githubusercontent.com/83648153/125118806-d5a33700-e10d-11eb-9766-8ae9db2c44d3.png)
 
 # Flowchart
 

@@ -40,10 +40,10 @@
 
 ## Crushing Unit
 
-# Bill of Materials
+
 ![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
 
-
+# Bill of Materials
 ***
 ## Sub-System 1: Cup Handling Unit
 ![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/124875821-f4f37480-dfe6-11eb-83dc-ef804c4eee0c.jpeg)

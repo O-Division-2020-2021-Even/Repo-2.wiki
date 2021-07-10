@@ -24,19 +24,17 @@
 ![Buzzer](https://user-images.githubusercontent.com/83648153/125118806-d5a33700-e10d-11eb-9766-8ae9db2c44d3.png)
 
 # Flowchart
-
 ***
 ## Sub-System 1:Cup handling unit
-![Flowchart Sub system 1](https://user-images.githubusercontent.com/83648153/124561539-a2398180-de5b-11eb-8e66-00d35be44adf.jpeg)
+![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125156035-0f615580-e181-11eb-95a6-777b30433ea7.jpeg)
 
 ## Sub-System 2:Cup disposal unit
-![Flowchart sub system 2](https://user-images.githubusercontent.com/83648153/124561550-a796cc00-de5b-11eb-8f7d-0b0dea4cc1e0.jpeg)
+![Subsytem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125156038-125c4600-e181-11eb-9595-ecfc3ab3d9e8.jpeg)
 
 ## Sub-System 3:Interface unit
-![Flowchart sub system 3](https://user-images.githubusercontent.com/83648153/124561560-aa91bc80-de5b-11eb-9cff-2fdd5fcb3714.jpeg)
+![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125156039-15573680-e181-11eb-9009-37f74bcd6636.jpeg)
 
 # Sub system wise circuit diagram:
-
 ***
 ## Interface Unit
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)

@@ -29,7 +29,7 @@
 ![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125156035-0f615580-e181-11eb-95a6-777b30433ea7.jpeg)
 
 ## Sub-System 2:Cup disposal unit
-![Subsytem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125156038-125c4600-e181-11eb-9595-ecfc3ab3d9e8.jpeg)
+![subsystem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125159782-3296ff80-e197-11eb-8db7-5a6fcd0a6d76.jpeg)
 
 ## Sub-System 3:Interface unit
 ![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125156039-15573680-e181-11eb-9009-37f74bcd6636.jpeg)

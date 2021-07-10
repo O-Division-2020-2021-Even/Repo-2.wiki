@@ -4,12 +4,11 @@
 
 # Flowchart
 ***
-![System Flowchart](https://user-images.githubusercontent.com/83648153/124832696-acae6500-df9a-11eb-8c39-a82cff6ad22a.jpeg)
+![System Flowchart](https://user-images.githubusercontent.com/83648153/125156033-0b353800-e181-11eb-9081-dd52a69d039c.jpeg)
 
 # Circuit
 ***
 ![Screenshot (455)](https://user-images.githubusercontent.com/83649528/125115412-ebfac400-e108-11eb-812b-ace82b580c57.png)
-
 
 # Bill of Materials
 ***

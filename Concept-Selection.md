@@ -53,7 +53,7 @@ Concept 3
 ![concept selected](https://user-images.githubusercontent.com/83649528/122892042-b0b77180-d362-11eb-915b-a439948f1588.jpg)
 
 # 6.5 Functional Clustering
-![function tree cluster 169](https://user-images.githubusercontent.com/83649528/122914060-e024a900-d377-11eb-8255-e7d94e95aca1.jpg)
+![Screenshot (458)](https://user-images.githubusercontent.com/83649528/125194716-16b35c80-e270-11eb-93fd-1b873dd987b0.png)
 
 # 6.6 Sub-system List
 |S.No|Sub-system|

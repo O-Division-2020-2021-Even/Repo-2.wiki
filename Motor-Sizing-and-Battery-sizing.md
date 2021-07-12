@@ -22,9 +22,9 @@
   
   τ = 6.615*(0.1/2) = 0.3307Nm
 
-  considering the Factor of Safety, i.e, FOS=1.5, we have τ as,
+  considering the Factor of Safety, i.e, FOS=1.2, we have τ as,
 
-  τ=0.3307*FOS=0.3307*1.5 = 0.4960Nm ----> Final Torque
+  τ=0.3307*FOS=0.3307*1.2 = 0.3960Nm ----> Final Torque
 
   By comparing with the Table of Specifications, 
 

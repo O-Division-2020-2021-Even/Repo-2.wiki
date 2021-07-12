@@ -29,9 +29,59 @@
 ## Flowchart
 ![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125345438-2cab4500-e376-11eb-9315-340c659ad330.jpeg)
 
-## Circuit                                                                                                        
-                                                     Cup Sensing Unit
+## Circuit                                                                                                                                                         
+![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
+
+## Bill Of Materials
+![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/125345708-7e53cf80-e376-11eb-8d72-aa7cf56bfb5b.jpeg)
+
+# Sub-System 2
+***
+
+## 3D Model
+                                                          Disposal
+![Disposal](https://user-images.githubusercontent.com/83648153/125347531-a6dcc900-e378-11eb-8519-584631dbdf99.png)
+
+                                                         Dustbin
+![Dustbin](https://user-images.githubusercontent.com/83648153/125347545-ab08e680-e378-11eb-9c77-29bce74f40de.png)
+
+## Flowchart
+![subsystem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125347568-b4924e80-e378-11eb-8bf3-87033d7c38c6.jpeg)
+
+## Circuit
+![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
+
+## Bill Of Materials
+![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/125347836-0a66f680-e379-11eb-820b-8ce70edf5005.jpeg)
+
+# Sub-System 3
+***
+
+## 3D Model
+                                                        Buzzer
+![Buzzer](https://user-images.githubusercontent.com/83648153/125348219-91b46a00-e379-11eb-9106-ee72cb4e5814.png)
+
+                                                      IR Sensor
+![IR Sensor](https://user-images.githubusercontent.com/83648153/125348233-95e08780-e379-11eb-9341-d333a0436d9c.png)
+
+                                                     Ultrasonic Sensor
+![Ultrasonic Sensor](https://user-images.githubusercontent.com/83648153/125348242-9842e180-e379-11eb-9708-480d774bd76f.png)
+
+## Flowchart
+![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125348266-9ed15900-e379-11eb-9a58-01beec874ca0.jpeg)
+
+## Circuit
 ![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
+
+## Bill Of Materials
+![Subsystem 3 BOM](https://user-images.githubusercontent.com/83648153/125348340-b577b000-e379-11eb-9e6f-88dc925d1815.jpeg)
+
+
+
+
+  
+
+
 
 
 

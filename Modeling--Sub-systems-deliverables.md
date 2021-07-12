@@ -43,7 +43,8 @@
 ![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
 
 ## Cup Sensing Unit
-![Screenshot (453)](https://user-images.githubusercontent.com/83649528/125107048-f82d5400-e0fd-11eb-8907-f7fca2e0ae3a.png)
+![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
+
 
 # Bill of Materials
 ***

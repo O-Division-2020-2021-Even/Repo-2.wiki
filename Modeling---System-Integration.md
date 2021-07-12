@@ -8,7 +8,8 @@
 
 # Circuit
 ***
-![Screenshot (455)](https://user-images.githubusercontent.com/83649528/125115412-ebfac400-e108-11eb-812b-ace82b580c57.png)
+![Screenshot (470)](https://user-images.githubusercontent.com/83649528/125330812-d550a900-e364-11eb-8423-4a93a51fc2d2.png)
+
 
 # Bill of Materials
 ***

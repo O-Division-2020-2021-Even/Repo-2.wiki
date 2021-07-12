@@ -1,60 +1,38 @@
-# 3D Model
-
+# Sub-System 1
 ***
-## Sub-System 1:Cup handling unit
-                                                            Crushing Pad
-![Crushing Pad](https://user-images.githubusercontent.com/83648153/124829074-bda8a780-df95-11eb-964c-d4d1e926b977.png)
-                                                              
-                                                             DC Motor
-![DC motor](https://user-images.githubusercontent.com/83648153/124829139-d5802b80-df95-11eb-9af3-d230b057ea3e.png
-)
 
-                                                              Gear
-![Gear](https://user-images.githubusercontent.com/83648153/124829144-d87b1c00-df95-11eb-9d3b-e8cd9e07036a.png)
+## 3D model
+                                                  Cup Handling Unit
+![Cup Handling Unit 1](https://user-images.githubusercontent.com/83648153/125345229-e6ee7c80-e375-11eb-8521-5b1b332893bd.png)
 
-## Sub-System 2:Cup disposal unit
-                                                             Bin
-![Bin](https://user-images.githubusercontent.com/83648153/124829276-0d876e80-df96-11eb-8434-9f9bf84badbb.png)
+                                                  Cup Handling Unit
+![Cup Handling Unit](https://user-images.githubusercontent.com/83648153/125345242-ea820380-e375-11eb-9c8e-22d9e372c151.png)
 
-## Sub-System 3:Interface unit
-                                                        IR Sensor, Switch and Buzzer
-![Proximity Sensor Switch and Buzzer](https://user-images.githubusercontent.com/83648153/125118790-d0de8300-e10d-11eb-83f7-a33f7d86f076.png)
+                                                     Piston
+![Piston](https://user-images.githubusercontent.com/83648153/125345273-f7065c00-e375-11eb-972b-8b80cdef716a.png)
 
-                                                               Buzzer
-![Buzzer](https://user-images.githubusercontent.com/83648153/125118806-d5a33700-e10d-11eb-9766-8ae9db2c44d3.png)
+                                                    Intermediate
+![Intermediate](https://user-images.githubusercontent.com/83648153/125345256-eeae2100-e375-11eb-8edf-fd4df94aff05.png)
 
-# Flowchart
-***
-## Sub-System 1:Cup handling unit
-![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125156035-0f615580-e181-11eb-95a6-777b30433ea7.jpeg)
+                                                   2nd Intermediate
+![2nd Intermediate](https://user-images.githubusercontent.com/83648153/125345188-d9d18d80-e375-11eb-864a-44d4aae7dc8d.png)
 
-## Sub-System 2:Cup disposal unit
-![subsystem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125159782-3296ff80-e197-11eb-8db7-5a6fcd0a6d76.jpeg)
+                                                      Support
+![Support](https://user-images.githubusercontent.com/83648153/125345320-0685a500-e376-11eb-91fc-6399ecdaf880.png)
 
-## Sub-System 3:Interface unit
-![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125156039-15573680-e181-11eb-9009-37f74bcd6636.jpeg)
+                                                         Nut
+![Nut](https://user-images.githubusercontent.com/83648153/125345343-0edde000-e376-11eb-9cc8-c837d8320ed2.png)
 
-# Sub system wise circuit diagram:
-***
-## Interface Unit
-![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
+                                                     DC Motor
+![DC Motor](https://user-images.githubusercontent.com/83648153/125345354-12716700-e376-11eb-8f80-2816fa49dc01.png)
 
-## Crushing Unit
-![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
+## Flowchart
+![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125345438-2cab4500-e376-11eb-9315-340c659ad330.jpeg)
 
-## Cup Sensing Unit
+## Circuit                                                                                                        
+                                                     Cup Sensing Unit
 ![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
 
 
-# Bill of Materials
-***
-## Sub-System 1: Cup Handling Unit
-![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/124875821-f4f37480-dfe6-11eb-83dc-ef804c4eee0c.jpeg)
-
-## Sub-System 2:Cup disposal unit
-![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/124868208-118aaf00-dfdd-11eb-8204-1a9a4b7fba58.jpeg)
-
-## Sub-System 3:Interface unit
-![Subsystem 3 BOM](https://user-images.githubusercontent.com/83648153/125159788-40e51b80-e197-11eb-9aa4-d933ad45153e.jpeg)
 
 

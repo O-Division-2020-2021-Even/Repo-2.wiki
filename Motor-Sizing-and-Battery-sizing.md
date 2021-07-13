@@ -28,7 +28,7 @@
 
   By comparing with the Table of Specifications, 
 
-  We need a DC motor of 10RPM @12V, 2A
+  We need a DC motor of 20RPM @12V, 2A
 
 ## Battery Sizing
 ***

@@ -74,7 +74,7 @@
 ![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
 
 ## Bill Of Materials
-![Subsystem 3 BOM](https://user-images.githubusercontent.com/83648153/125348340-b577b000-e379-11eb-9e6f-88dc925d1815.jpeg)
+![sub system 3 bmo](https://user-images.githubusercontent.com/83646235/125393046-dadddb80-e3c4-11eb-9cb3-d20a5b17918a.png)
 
 
 

@@ -61,7 +61,7 @@
                                                             3.2 Cup Disposal Unit - Crushing Unit :
 ![motor crushing](https://user-images.githubusercontent.com/83649528/125449292-0c0575b8-0509-4564-b737-88d8ac2dfd30.png)
 ## 3.3 Interface Unit :
-![Buzzer](https://user-images.githubusercontent.com/83649528/125448670-bbb23e19-0f7d-4b3b-8fe3-391528c08f1b.png)
+![sensing interface](https://user-images.githubusercontent.com/83649528/125449916-e50ecb2b-0149-4e6a-a03f-86c168cd97ef.png)
 
 ***
 

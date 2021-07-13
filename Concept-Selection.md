@@ -62,7 +62,24 @@ Concept 3
 |2|Cup Disposal Unit|
 |3|Interface Unit|
 
-# Interaction Details
+# 6.7 Interaction Details
+|Cup Handling Unit|Cup Disposal Unit|Interface Unit|
+|-----------------|-----------------|--------------|
+|material Interaction| ✓ | ✗| 
+|Data Interaction| ✗ | ✓ | 
+|Spatial Interaction|  ✓  |  ✓ |
+
+|Cup Disposal Unit|Cup Handling Unit|Interface Unit|
+|-----------------|-----------------|--------------|
+|material Interaction|  ✓  | ✗ |
+|Data Interaction| ✓ | ✓ |
+|Spatial Interaction|  ✓ | ✗ |
+
+|Interface Unit|Cup Disposal Unit|Cup Handling Unit|
+|-----------------|-----------------|--------------|
+|material Interaction| ✓ | ✗ |
+|Data Interaction|  |✓  | ✓ |
+|Spatial Interaction|  ✓ | ✓  |
 
 
 

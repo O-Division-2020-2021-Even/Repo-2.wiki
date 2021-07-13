@@ -12,7 +12,7 @@
 ![System Flowchart](https://user-images.githubusercontent.com/83648153/125348857-6716e100-e37a-11eb-9d97-92e8e2e65e70.jpeg)
 
 ## Circuit
-![final cicuit](https://user-images.githubusercontent.com/83649528/125444628-16e2c7b6-cca8-4f6f-bfcc-0ded5617f962.png)
+![final final circuit](https://user-images.githubusercontent.com/83649528/125445322-327ad431-5a3c-4c52-82c8-6e55c1fb61b8.png)
 
 
 ## Bill Of Materials

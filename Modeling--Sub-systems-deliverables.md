@@ -58,7 +58,7 @@
 ## 3.1 Cup handling Unit :                                                                                                                                                      
 ![cup sensing unit](https://user-images.githubusercontent.com/83649528/125448261-5cd72a82-dbdc-4c81-9a9c-8f098719e759.png)
 
-                                                            3.2 Cup Disposal Unit - Crushing Unit :
+                                                    3.2 Cup Disposal Unit - Crushing Unit :
 ![motor crushing](https://user-images.githubusercontent.com/83649528/125449292-0c0575b8-0509-4564-b737-88d8ac2dfd30.png)
 ## 3.3 Interface Unit :
 ![sensing interface](https://user-images.githubusercontent.com/83649528/125449916-e50ecb2b-0149-4e6a-a03f-86c168cd97ef.png)

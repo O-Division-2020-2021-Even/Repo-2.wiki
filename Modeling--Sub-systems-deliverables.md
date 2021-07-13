@@ -56,12 +56,10 @@
 
 # 3 Circuits : 
 ## 3.1 Cup handling Unit :                                                                                                                                                      
-![cup sensing unit](https://user-images.githubusercontent.com/83649528/125448261-5cd72a82-dbdc-4c81-9a9c-8f098719e759.png)
-
-                                                    3.2 Cup Disposal Unit - Crushing Unit :
-![motor crushing](https://user-images.githubusercontent.com/83649528/125449292-0c0575b8-0509-4564-b737-88d8ac2dfd30.png)
+![111](https://user-images.githubusercontent.com/83649528/125472359-673b8155-8519-4abb-95ba-986087678e0f.png)
+                                             
 ## 3.3 Interface Unit :
-![sensing interface](https://user-images.githubusercontent.com/83649528/125449916-e50ecb2b-0149-4e6a-a03f-86c168cd97ef.png)
+![3](https://user-images.githubusercontent.com/83649528/125471711-359e0250-ff8c-4b30-af82-07393c122f30.png)
 
 ***
 

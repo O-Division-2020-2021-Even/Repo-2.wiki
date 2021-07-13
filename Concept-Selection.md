@@ -62,6 +62,8 @@ Concept 3
 |2|Cup Disposal Unit|
 |3|Interface Unit|
 
+# Interaction Details
+
 
 
 

@@ -60,7 +60,7 @@
 ## 3.2 Cup Disposal Unit :
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
 ## 3.3 Interface Unit :
-![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
+![Buzzer](https://user-images.githubusercontent.com/83649528/125448670-bbb23e19-0f7d-4b3b-8fe3-391528c08f1b.png)
 
 ***
 

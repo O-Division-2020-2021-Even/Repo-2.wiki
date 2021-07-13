@@ -4,7 +4,6 @@
                                                   Cup Handling Unit
 ![Cup Handling Unit 1](https://user-images.githubusercontent.com/83648153/125345229-e6ee7c80-e375-11eb-8521-5b1b332893bd.png)
 
-                                                  Cup Handling Unit
 ![Cup Handling Unit](https://user-images.githubusercontent.com/83648153/125345242-ea820380-e375-11eb-9c8e-22d9e372c151.png)
 
                                                      Piston
@@ -45,32 +44,32 @@
 
 ***
 
-# Flowcharts
-## Cup handling Unit :
+# 2 Flowcharts :
+## 2.1 Cup handling Unit :
 ![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125345438-2cab4500-e376-11eb-9315-340c659ad330.jpeg)
-## Cup Disposal Unit :
+## 2.2 Cup Disposal Unit :
 ![subsystem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125347568-b4924e80-e378-11eb-8bf3-87033d7c38c6.jpeg)
-## Interface Unit :
+## 2.3 Interface Unit :
 ![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125348266-9ed15900-e379-11eb-9a58-01beec874ca0.jpeg)
 
 ***
 
-# Circuits : 
-## Cup handling Unit :                                                                                                                                                      
+# 3 Circuits : 
+## 3.1 Cup handling Unit :                                                                                                                                                      
 ![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
-## Cup Disposal Unit :
+## 3.2 Cup Disposal Unit :
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
-## Interface Unit :
+## 3.3 Interface Unit :
 ![Screenshot (471)](https://user-images.githubusercontent.com/83649528/125332296-8dcb1c80-e366-11eb-94b0-8365b9c03985.png)
 
 ***
 
-# Bill Of Materials :
-## Cup handling Unit :
+# 4 Bill Of Materials :
+## 4.1 Cup handling Unit :
 ![Sub System 2 Bill of Materials](https://user-images.githubusercontent.com/83648153/125347836-0a66f680-e379-11eb-820b-8ce70edf5005.jpeg)
-## Cup Disposal Unit :
+## 4.2 Cup Disposal Unit :
 ![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/125345708-7e53cf80-e376-11eb-8d72-aa7cf56bfb5b.jpeg)
-## Interface Unit :
+## 4.3 Interface Unit :
 ![sub system 3 bmo](https://user-images.githubusercontent.com/83646235/125393046-dadddb80-e3c4-11eb-9cb3-d20a5b17918a.png)
 
 

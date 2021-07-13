@@ -56,7 +56,7 @@
 
 # 3 Circuits : 
 ## 3.1 Cup handling Unit :                                                                                                                                                      
-![Screenshot (451)](https://user-images.githubusercontent.com/83649528/125102728-3bd18f00-e0f9-11eb-8835-16251ad514e1.png)
+![cup sensing unit](https://user-images.githubusercontent.com/83649528/125448261-5cd72a82-dbdc-4c81-9a9c-8f098719e759.png)
 ## 3.2 Cup Disposal Unit :
 ![Screenshot (448)](https://user-images.githubusercontent.com/83649528/125080366-59472e80-e0e2-11eb-8a76-498ec561969f.png)
 ## 3.3 Interface Unit :

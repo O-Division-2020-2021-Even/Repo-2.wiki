@@ -17,5 +17,5 @@
 
 
 ## Bill Of Materials
-![system bmo](https://user-images.githubusercontent.com/83646235/125393444-99016500-e3c5-11eb-81f2-1586d50ef5a4.png)
+![final BMO](https://user-images.githubusercontent.com/83646235/125737715-85f415a7-ee90-443e-bae9-1960002f3633.png)
 

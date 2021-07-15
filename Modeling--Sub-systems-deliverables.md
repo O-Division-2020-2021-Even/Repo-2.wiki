@@ -67,7 +67,7 @@
 ## 4.1 Cup handling Unit :
 ![sub system 1](https://user-images.githubusercontent.com/83646235/125736050-5d7ce1c7-d6cf-432d-a912-454cccd74244.png)
 ## 4.2 Cup Disposal Unit :
-![Subsystem 1 Bill of Materials](https://user-images.githubusercontent.com/83648153/125345708-7e53cf80-e376-11eb-8d72-aa7cf56bfb5b.jpeg)
+![subsystem 2](https://user-images.githubusercontent.com/83646235/125736554-43d7f4a3-d3fc-4116-a09b-6eab019c9bae.png)
 ## 4.3 Interface Unit :
 ![sub system 3 bmo](https://user-images.githubusercontent.com/83646235/125393046-dadddb80-e3c4-11eb-9cb3-d20a5b17918a.png)
 

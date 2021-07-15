@@ -48,8 +48,9 @@
 ## 2.1 Cup handling Unit :
 ![subsystem 1](https://user-images.githubusercontent.com/83646235/125737993-2dbffa69-5c99-4198-bb72-47fac0534860.png)
 ## 2.2 Cup Disposal Unit :
-
+![subsystem 2](https://user-images.githubusercontent.com/83646235/125738170-e5b531f2-30db-41c8-b08e-52b11c6bf9f1.png)
 ## 2.3 Interface Unit :
+
 
 
 ***

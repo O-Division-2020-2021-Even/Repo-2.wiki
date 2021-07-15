@@ -46,11 +46,11 @@
 
 # 2 Flowcharts :
 ## 2.1 Cup handling Unit :
-![Subsytem1 Flowchart](https://user-images.githubusercontent.com/83648153/125345438-2cab4500-e376-11eb-9315-340c659ad330.jpeg)
+![subsystem 1](https://user-images.githubusercontent.com/83646235/125737993-2dbffa69-5c99-4198-bb72-47fac0534860.png)
 ## 2.2 Cup Disposal Unit :
-![subsystem 2 Flowchart](https://user-images.githubusercontent.com/83648153/125347568-b4924e80-e378-11eb-8bf3-87033d7c38c6.jpeg)
+
 ## 2.3 Interface Unit :
-![Subsystem 3 Flowchart](https://user-images.githubusercontent.com/83648153/125348266-9ed15900-e379-11eb-9a58-01beec874ca0.jpeg)
+
 
 ***
 

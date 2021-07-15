@@ -69,7 +69,8 @@
 ## 4.2 Cup Disposal Unit :
 ![subsystem 2](https://user-images.githubusercontent.com/83646235/125736554-43d7f4a3-d3fc-4116-a09b-6eab019c9bae.png)
 ## 4.3 Interface Unit :
-![sub system 3 bmo](https://user-images.githubusercontent.com/83646235/125393046-dadddb80-e3c4-11eb-9cb3-d20a5b17918a.png)
+![subsystem 3](https://user-images.githubusercontent.com/83646235/125736719-8b77cfb7-d102-49c0-bd03-7dbd80deeaa8.png)
+
 
 
 

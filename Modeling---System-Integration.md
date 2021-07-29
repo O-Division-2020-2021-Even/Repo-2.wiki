@@ -15,6 +15,7 @@
 ## Circuit
 ![final final circuit](https://user-images.githubusercontent.com/83649528/125445322-327ad431-5a3c-4c52-82c8-6e55c1fb61b8.png)
 
+BRD File:https://github.com/O-Division-2020-2021-Even/Repo-2/blob/main/final%20integrated%20circuit.brd
 
 ## Bill Of Materials
 ![final BMO](https://user-images.githubusercontent.com/83646235/125737715-85f415a7-ee90-443e-bae9-1960002f3633.png)

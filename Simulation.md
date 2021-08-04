@@ -9,3 +9,4 @@
 [3D Model.zip](https://github.com/O-Division-2020-2021-Even/Repo-2/files/6930630/3D.Model.zip)
 
 ### Circuit Files
+[Circuit.zip](https://github.com/O-Division-2020-2021-Even/Repo-2/files/6932762/Circuit.zip)
